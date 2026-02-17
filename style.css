@@ -1,0 +1,137 @@
+body {
+    font-family: sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 800px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+h1 span {
+    transition: all 0.3s ease-in-out;
+    display: inline-block;
+}
+
+.input-section {
+    margin-bottom: 20px;
+}
+
+#text-input {
+    width: 80%;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.typography-display {
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px dashed #ccc;
+    border-radius: 5px;
+    min-height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap; /* Allow wrapping of letters */
+    word-break: break-all; /* Break long words */
+    gap: 5px; /* Add some space between letters */
+}
+
+.typography-display span {
+    transition: all 0.3s ease-in-out;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.controls button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.download-options {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.controls button:hover {
+    background-color: #0056b3;
+}
+
+.customization-controls {
+    margin-top: 30px;
+    text-align: left;
+    padding: 20px;
+    border-top: 1px solid #eee;
+}
+
+.customization-controls h2 {
+    margin-top: 0;
+    text-align: center;
+    color: #555;
+}
+
+.control-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.control-group label {
+    font-size: 16px;
+}
+
+#font-family-select {
+    padding: 5px;
+    border-radius: 5px;
+    width: 60%;
+}
+
+#color-picker {
+    width: 60%;
+    height: 30px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#font-size-slider {
+    width: 60%;
+}

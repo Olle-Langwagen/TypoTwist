@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Background -->
+  <rect width="64" height="64" fill="#007bff" rx="8"/>
+  
+  <!-- T -->
+  <text x="8" y="48" font-size="32" font-weight="bold" fill="#ff6b6b" font-family="Arial">T</text>
+  
+  <!-- w rotated -->
+  <g transform="translate(24, 32) rotate(-15)">
+    <text x="0" y="20" font-size="28" font-weight="bold" fill="#4ecdc4" font-family="Georgia">w</text>
+  </g>
+  
+  <!-- T tilted -->
+  <g transform="translate(42, 24) rotate(20)">
+    <text x="0" y="20" font-size="32" font-weight="bold" fill="#ffe66d" font-family="Verdana">T</text>
+  </g>
+</svg>

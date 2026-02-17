@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TypoTwist</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+    <div class="container">
+        <!-- Main title with each letter in a separate span for styling -->
+        <h1 id="main-title"><span>T</span><span>y</span><span>p</span><span>o</span><span>T</span><span>w</span><span>i</span><span>s</span><span>t</span></h1>
+        
+        <div class="input-section">
+            <input type="text" id="text-input" placeholder="Enter your text here...">
+        </div>
+
+        <div id="typography-display" class="typography-display"></div>
+
+        <div class="controls">
+            <button id="randomize-btn">Randomize</button>
+            <div class="download-options">
+                <button id="download-btn">Download as Image</button>
+                <input type="checkbox" id="transparent-bg-checkbox">
+                <label for="transparent-bg-checkbox">Transparent BG</label>
+            </div>
+        </div>
+
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
