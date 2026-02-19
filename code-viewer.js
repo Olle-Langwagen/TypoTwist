@@ -14,7 +14,7 @@ const CodeViewer = {
     },
 
     copyToClipboard() {
-        const codeText = this.rawHtmlCode;
+        const codeText = this.displayHtmlCode;
         
         if (!codeText) return;
         
@@ -114,15 +114,10 @@ ${formattedSpans}
 </html>`;
 
         // Store raw code for copying
-        this.rawHtmlCode = completeHtml;
+        this.displayHtmlCode = completeHtml;
         
-        // HTML escaping for display only - we want to show the code, not render it
-        const htmlDisplay = completeHtml
-            .replace(/&/g, '&amp;')
-            .replace(/</g, '&lt;')
-            .replace(/>/g, '&gt;');
-        
-        document.getElementById('html-code-content').textContent = htmlDisplay;
+        // Display the raw code as text (using textContent prevents rendering, shows as plain code)
+        document.getElementById('html-code-content').textContent = completeHtml;
     }
 };
 

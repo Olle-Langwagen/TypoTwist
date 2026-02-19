@@ -1,7 +1,8 @@
 document.addEventListener('DOMContentLoaded', () => {
     const textInput = document.getElementById('text-input');
     const randomizeBtn = document.getElementById('randomize-btn');
-    const downloadBtn = document.getElementById('download-btn');
+    const downloadPngBtn = document.getElementById('download-png-btn');
+    const downloadSvgBtn = document.getElementById('download-svg-btn');
     const typographyDisplay = document.getElementById('typography-display');
     const transparentBgCheckbox = document.getElementById('transparent-bg-checkbox');
 
@@ -93,27 +94,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
 
-    // Download the typography display as an image
-    downloadBtn.addEventListener('click', () => {
+    // Download as PNG
+    downloadPngBtn.addEventListener('click', () => {
+        ExportManager.downloadAsPNG(typographyDisplay, transparentBgCheckbox.checked);
+    });
 
-        const options = {};
-
-        if (transparentBgCheckbox.checked) {
-            options.backgroundColor = null;
-        }
-
-        else 
-        {
-            options.backgroundColor = '#FFFFFF';
-        }
-
-        // Use html2canvas to capture the typography display and trigger a download
-        html2canvas(typographyDisplay, options).then(canvas => {
-            const link = document.createElement('a');
-            link.download = 'typography.png';
-            link.href = canvas.toDataURL('image/png');
-            link.click();
-        });
+    // Download as SVG
+    downloadSvgBtn.addEventListener('click', () => {
+        ExportManager.downloadAsSVG(typographyDisplay, transparentBgCheckbox.checked);
     });
 
     // Randomize the main title, uses the same function as the main text xd
