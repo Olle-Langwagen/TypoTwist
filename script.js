@@ -122,7 +122,27 @@ document.addEventListener('DOMContentLoaded', () => {
         titleSpans.forEach(span => randomizeLetterStyle(span));
     }
 
+    // Store original updateText and randomizeAllLetters
+    const originalUpdateText = updateText;
+    const originalRandomizeAllLetters = randomizeAllLetters;
+
+    // Override updateText to also update code display
+    updateText = function() {
+        originalUpdateText();
+        CodeViewer.updateDisplay(typographyDisplay);
+    };
+
+    // Override randomizeAllLetters to also update code display
+    randomizeAllLetters = function() {
+        originalRandomizeAllLetters();
+        CodeViewer.updateDisplay(typographyDisplay);
+    };
+
+    randomizeBtn.addEventListener('click', () => {
+        randomizeAllLetters();
+    });
+
     loadGoogleFonts();
     randomizeMainTitle();
-    updateText(); // Initial call
+    updateText(); // Initial call - this will also initialize code viewer
 });
